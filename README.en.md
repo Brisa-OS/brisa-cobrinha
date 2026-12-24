@@ -2,6 +2,8 @@
 
 # Brisa Cobrinha (Snake)
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Screenshot on the tablet"></p>
+
 **The snake game, made for fingers.** Eat, grow and don't bite yourself: speed goes up with length and your best
 score is kept.
 

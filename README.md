@@ -2,6 +2,8 @@
 
 # Brisa Cobrinha
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Captura de tela no tablet"></p>
+
 **O jogo da cobrinha, feito para o dedo.** Coma, cresça e não bata em si mesma: a velocidade sobe com o tamanho e o
 recorde fica guardado.
 
